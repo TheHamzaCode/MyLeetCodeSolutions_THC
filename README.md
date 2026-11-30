@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0015-3sum) |
 | [0142-linked-list-cycle-ii](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0283-move-zeroes) |
 ## Stack
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0078-subsets) |
 | [0209-minimum-size-subarray-sum](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/0904-fruit-into-baskets) |
 | [1019-next-greater-node-in-linked-list](https://github.com/TheHamzaCode/MyLeetCodeSolutions_THC/tree/master/1019-next-greater-node-in-linked-list) |
